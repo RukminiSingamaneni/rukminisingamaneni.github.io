@@ -1,0 +1,50 @@
+{
+  "name": "Rukmini Singamaneni",
+  "title": "AI Product Engineer | Agentic AI & GenAI",
+  "summary": "AI Product Engineer designing and shipping Generative AI solutions, multi-agent systems and cloud-native applications across healthcare and financial services. Works in Python with LangChain, LangGraph, DSPy and AWS Bedrock, and builds RAG pipelines with the monitoring, validation and governance documentation that production systems need.",
+  "location": "Milwaukee, WI",
+  "photo": {
+    "src": "assets/images/rukmini-singamaneni.jpg",
+    "alt": "Portrait of Rukmini Singamaneni"
+  },
+  "readouts": [
+    {
+      "value": "20%",
+      "label": "lower reporting turnaround, V dot"
+    },
+    {
+      "value": "50+",
+      "label": "data quality issues resolved, V dot"
+    },
+    {
+      "value": "89%",
+      "label": "sentiment accuracy with BERT and LSTM"
+    },
+    {
+      "value": "30%",
+      "label": "lower ICU wait times, hospital agent"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Résumé",
+      "href": "assets/files/rukmini-singamaneni-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/RukminiSingamaneni",
+    "email": "rukminisingamaneni03@gmail.com",
+    "phone": "414-345-8488"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "projects": [
+    {
+      "name": "fantrap",
+      "category": "Text-to-SQL",
+      "description": "A guarded text-to-SQL pipeline over a DuckDB accounts-receivable warehouse. A sqlglot guard rejects fan-trap and chasm-trap joins, writes, restricted tables and invented identifiers before execution, then returns repair feedback to the model.",
+      "highlights": [
+        "Execution accuracy of 32/35 guarded against 22/35 raw on the seed-7 warehouse.",
+        "No forbidden table or column reads in guarded mode, against 3 for the raw pipeline.",
+        "All 5 refusal cases handled correctly; the raw pipeline got 0 of 5."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "sqlglot",
+        "Text-to-SQL",
+        "LLM guardrails"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/fantrap"
+      },
+      "image": "assets/images/projects/fantrap.svg",
+      "hero": {
+        "src": "assets/images/projects/fantrap-hero.jpg",
+        "alt": "fantrap — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "endstate",
+      "category": "Agent evaluation",
+      "description": "A deterministic evaluation harness for a travel-rebooking support agent. It grades the booking database the agent leaves behind, checks every action against declarative fare rules, and reports pass^k reliability over repeated trials.",
+      "highlights": [
+        "60 seeded tasks graded by final database state against seven fare rules.",
+        "Reports pass^k and pass@k with bootstrap intervals over tasks.",
+        "Validated against a rule-based agent whose pass^k is known in closed form."
+      ],
+      "technologies": [
+        "Python",
+        "pydantic",
+        "YAML",
+        "Agent evaluation",
+        "Bootstrap CIs"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/endstate"
+      },
+      "image": "assets/images/projects/endstate.svg",
+      "hero": {
+        "src": "assets/images/projects/endstate-hero.jpg",
+        "alt": "endstate — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "asofrag",
+      "category": "RAG",
+      "description": "A RAG tool that answers HR policy questions using the handbook clauses in force on a given date. It ranks them with BM25 and a hashing embedding fused by reciprocal rank fusion, and validates every citation the model returns.",
+      "highlights": [
+        "Handbook timeline of five editions with 14 amended, 4 repealed and 5 introduced clauses.",
+        "Citation validator flags out-of-force, not-retrieved and missing-quote citations.",
+        "Ablation against a naive, recency-boosted retriever."
+      ],
+      "technologies": [
+        "Python",
+        "BM25",
+        "numpy",
+        "pydantic",
+        "Reciprocal rank fusion"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/asofrag"
+      },
+      "image": "assets/images/projects/asofrag.svg",
+      "hero": {
+        "src": "assets/images/projects/asofrag-hero.jpg",
+        "alt": "asofrag — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "chartfaith",
+      "category": "Clinical NLP",
+      "description": "A tool for clinical documentation teams that checks LLM-drafted discharge-summary claims against encounter notes. It extracts typed slots such as dose, laterality and negation and flags the slot that disagrees, naming the source sentence.",
+      "highlights": [
+        "Scored on 80 synthetic encounters with 280 planted errors or paraphrases across 880 claims.",
+        "Recall of 1.000 on every planted error type, with Wilson 95% intervals.",
+        "Test-split dose recall of 1.000 against 0.312 for a cosine-similarity baseline."
+      ],
+      "technologies": [
+        "Python",
+        "BM25",
+        "NLP",
+        "Slot extraction",
+        "LLM judge"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/chartfaith"
+      },
+      "image": "assets/images/projects/chartfaith.svg",
+      "hero": {
+        "src": "assets/images/projects/chartfaith-hero.jpg",
+        "alt": "chartfaith — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "clauseanchor",
+      "category": "Legal AI",
+      "description": "Reviews a contract against a negotiation playbook and reports only findings anchored to a verbatim span with character offsets. A scan for \"notwithstanding\" and \"subject to\" clauses catches overrides the model never looked at.",
+      "highlights": [
+        "RED recall and precision of 1.000 on 120 synthetic contracts and 960 issue labels.",
+        "Anchor rate of 1.000 against 0.936 for a trust-the-model baseline."
+      ],
+      "technologies": [
+        "Python",
+        "BM25",
+        "YAML",
+        "Retrieval",
+        "Offline stand-in model"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/clauseanchor"
+      },
+      "image": "assets/images/projects/clauseanchor.svg",
+      "hero": {
+        "src": "assets/images/projects/clauseanchor-hero.jpg",
+        "alt": "clauseanchor — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "judgeaudit",
+      "category": "LLM evaluation",
+      "description": "Audits an LLM-as-judge for position bias, length bias and agreement with human labels before its win rate decides a release. It applies three pass/fail gates and recomputes the win rate with answer lengths equalised.",
+      "highlights": [
+        "Uses 600 question pairs and 300 padded pairs, each judged in both orders.",
+        "CLI exits non-zero when a gate fails, so it can run in CI.",
+        "Validated against a simulated judge with planted biases of known size."
+      ],
+      "technologies": [
+        "Python",
+        "Logistic regression",
+        "Cohen's kappa",
+        "Bootstrap CIs",
+        "YAML"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/judgeaudit"
+      },
+      "image": "assets/images/projects/judgeaudit.svg",
+      "hero": {
+        "src": "assets/images/projects/judgeaudit-hero.jpg",
+        "alt": "judgeaudit — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "stalefact",
+      "category": "LLM memory evaluation",
+      "description": "Compares four conversation-memory strategies for an LLM assistant across many calls of an insurance claim. Answers that give a fact's old value after it changed count as stale, and retention is reported per memory token.",
+      "highlights": [
+        "120 synthetic claim conversations with 15,689 turns.",
+        "Window, rolling summary, fact ledger and hybrid strategies run under four token budgets.",
+        "Bootstrap 95% intervals over conversations from 1,000 seeded resamples."
+      ],
+      "technologies": [
+        "Python",
+        "httpx",
+        "Bootstrap CIs",
+        "Memory strategies",
+        "OpenAI-compatible API"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/stalefact"
+      },
+      "image": "assets/images/projects/stalefact.svg",
+      "hero": {
+        "src": "assets/images/projects/stalefact-hero.jpg",
+        "alt": "stalefact — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "routeset",
+      "category": "Conformal prediction",
+      "description": "Routes bank complaints to one of nine queues using an LLM's label scores and split conformal prediction. It auto-routes only when the prediction set is a single queue and sends the rest to a triage list by score and deadline.",
+      "highlights": [
+        "6,000 synthetic complaints with 2,000 calibration and 4,000 test.",
+        "Mondrian per-class calibration protects the rare fraud queue, which is 4% of volume.",
+        "Coverage guarantee checked empirically over 200 random splits."
+      ],
+      "technologies": [
+        "Python",
+        "Conformal prediction",
+        "LAC",
+        "APS",
+        "LLM scoring"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/routeset"
+      },
+      "image": "assets/images/projects/routeset.svg",
+      "hero": {
+        "src": "assets/images/projects/routeset-hero.jpg",
+        "alt": "routeset — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "credit-scorecard",
+      "category": "Credit risk",
+      "description": "A credit application scorecard with four reject-inference strategies, built on a seeded simulator that keeps the hidden outcomes of declined applicants. Each strategy is scored on predicted versus true bad rate at each cut-off.",
+      "highlights": [
+        "30,000 simulated applicants over 24 vintages, about 9% bad.",
+        "Points scaled to 600 at 50:1 odds, with 20 points to double the odds.",
+        "Compares accepts-only, fuzzy augmentation, parcelling and test-cell IPW."
+      ],
+      "technologies": [
+        "Python",
+        "Logistic regression",
+        "Weight of evidence",
+        "Reject inference",
+        "Simulation"
+      ],
+      "links": {
+        "source": "https://github.com/RukminiSingamaneni/credit-scorecard"
+      },
+      "image": "assets/images/projects/credit-scorecard.svg",
+      "hero": {
+        "src": "assets/images/projects/credit-scorecard-hero.jpg",
+        "alt": "credit-scorecard — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

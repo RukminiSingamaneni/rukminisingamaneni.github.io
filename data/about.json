@@ -1,0 +1,38 @@
+{
+  "paragraphs": [
+    "I build agentic AI systems and GenAI applications: multi-agent orchestration, retrieval-augmented generation, NL2SQL and the evaluation and monitoring around them.",
+    "At UnitedHealthcare I work on an AI-driven claims analytics and insurance automation platform. I architect serverless multi-agent solutions on AWS Bedrock and track agent behavior with CloudWatch and MLflow.",
+    "Before that I built credit-risk models at HCL Technologies and cloud data pipelines at V dot Technologies. The pipelines cut reporting turnaround by 20% and the data-quality work resolved more than 50 issues.",
+    "My public repositories are evaluation-focused tools for LLM systems: guarded text-to-SQL, agent grading, date-aware RAG and judge audits. All of them run on synthetic data."
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "Agentic AI, GenAI, RAG"
+    },
+    {
+      "label": "Current role",
+      "value": "Agentic AI / GenAI Engineer"
+    },
+    {
+      "label": "Current employer",
+      "value": "UnitedHealthcare"
+    },
+    {
+      "label": "Domains",
+      "value": "Healthcare, financial services"
+    },
+    {
+      "label": "Base",
+      "value": "Milwaukee, WI"
+    },
+    {
+      "label": "Degree",
+      "value": "MS, CS & Information Systems"
+    },
+    {
+      "label": "Certification",
+      "value": "PCAP Certified Python Programmer"
+    }
+  ]
+}

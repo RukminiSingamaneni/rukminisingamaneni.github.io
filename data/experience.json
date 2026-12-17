@@ -1,0 +1,91 @@
+{
+  "roles": [
+    {
+      "company": "UnitedHealthcare",
+      "logo": "assets/images/logos/unitedhealthcare.svg",
+      "title": "Agentic AI / GenAI Engineer",
+      "start": "Aug 2025",
+      "end": "Present",
+      "location": "Minnetonka, MN",
+      "description": "Intelligent Healthcare Platform: AI-driven claims analytics and insurance automation built on multi-agent AI.",
+      "highlights": [
+        "Architected serverless multi-agent AI solutions on AWS Bedrock, with planner, executor and reviewer agents automating complex healthcare workflows.",
+        "Built agent orchestration with LangChain and LangGraph for dynamic task allocation, workflow execution and communication between autonomous agents.",
+        "Designed RAG pipelines on FAISS, pgvector and Pinecone for semantic search across structured and unstructured healthcare data.",
+        "Used DSPy for prompt optimization, response evaluation and regression testing; implemented NL2SQL with OpenAI APIs and Anthropic Claude through AWS Bedrock.",
+        "Set up agent observability with AWS CloudWatch and MLflow: execution tracing, latency analysis, decision logging and error diagnostics."
+      ],
+      "technologies": [
+        "Python",
+        "AWS Bedrock",
+        "AWS Lambda",
+        "LangChain",
+        "LangGraph",
+        "DSPy",
+        "FAISS",
+        "pgvector",
+        "Pinecone",
+        "MLflow",
+        "Docker",
+        "GitLab"
+      ]
+    },
+    {
+      "company": "HCL Technologies",
+      "logo": "assets/images/logos/hcl-technologies.svg",
+      "title": "Junior Data Scientist",
+      "start": "Oct 2023",
+      "end": "Jul 2024",
+      "location": "Hyderabad, India",
+      "description": "Credit risk analytics for banking and financial services.",
+      "highlights": [
+        "Developed and validated predictive models in Python, R and SQL for credit default prediction, customer risk profiling and behavioral analysis.",
+        "Applied XGBoost and Scikit-learn regression, classification and ensemble methods for risk segmentation, credit assessment and underwriting decisions.",
+        "Engineered large-scale financial data processing pipelines with Apache Spark and Hadoop HDFS.",
+        "Built Tableau and Matplotlib dashboards and executive reports on credit risk metrics and portfolio trends.",
+        "Monitored deployed models for degradation and data drift, and documented methodology, assumptions and validation results for audit."
+      ],
+      "technologies": [
+        "Python",
+        "R",
+        "SQL",
+        "Apache Spark",
+        "Hadoop HDFS",
+        "Scikit-learn",
+        "XGBoost",
+        "Pandas",
+        "NumPy",
+        "Tableau",
+        "Git"
+      ]
+    },
+    {
+      "company": "V dot Technologies",
+      "logo": "assets/images/logos/v-dot-technologies.svg",
+      "title": "Software Engineer",
+      "start": "Oct 2022",
+      "end": "Sep 2023",
+      "location": "Bengaluru, India",
+      "description": "Cloud data engineering and business intelligence.",
+      "highlights": [
+        "Developed and deployed automated analytics pipelines with AWS Glue, Lambda and S3, reducing reporting turnaround time by 20%.",
+        "Automated infrastructure provisioning with AWS CloudFormation, improving operational efficiency by 15%.",
+        "Implemented Docker-based ETL workflows and CI/CD automation with AWS CodePipeline for more reliable deployments.",
+        "Identified and resolved 50+ data quality issues with business analysts, improving dashboard accuracy and reporting reliability.",
+        "Added pipeline monitoring, data validation and alerting to protect data integrity."
+      ],
+      "technologies": [
+        "Python",
+        "AWS Glue",
+        "AWS Lambda",
+        "AWS S3",
+        "AWS EC2",
+        "AWS CloudFormation",
+        "AWS CodePipeline",
+        "Docker",
+        "Pandas",
+        "NumPy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "groups": [
+    {
+      "name": "GenAI & Agents",
+      "items": [
+        "LangChain",
+        "LangGraph",
+        "DSPy",
+        "OpenAI APIs",
+        "Anthropic Claude",
+        "AWS Bedrock",
+        "Multi-Agent Systems",
+        "Prompt Engineering",
+        "Agent Orchestration",
+        "Agentic Workflows"
+      ]
+    },
+    {
+      "name": "RAG & Vector Search",
+      "items": [
+        "FAISS",
+        "Pinecone",
+        "pgvector",
+        "Milvus",
+        "Weaviate",
+        "Semantic Search",
+        "Hybrid RAG",
+        "RAG Pipelines",
+        "NL2SQL",
+        "NLP"
+      ]
+    },
+    {
+      "name": "Programming & Data",
+      "items": [
+        "Python",
+        "R",
+        "SQL",
+        "PySpark",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn"
+      ]
+    },
+    {
+      "name": "ML & Deep Learning",
+      "items": [
+        "TensorFlow",
+        "PyTorch",
+        "Keras",
+        "XGBoost",
+        "BERT",
+        "LSTM",
+        "Predictive Modeling",
+        "Time-Series Forecasting"
+      ]
+    },
+    {
+      "name": "Cloud & Data Engineering",
+      "items": [
+        "AWS S3",
+        "AWS EC2",
+        "AWS Lambda",
+        "AWS Glue",
+        "AWS Redshift",
+        "AWS Athena",
+        "AWS CloudWatch",
+        "AWS CloudFormation",
+        "Databricks",
+        "Apache Spark",
+        "Apache Kafka",
+        "Apache Airflow"
+      ]
+    },
+    {
+      "name": "MLOps & DevOps",
+      "items": [
+        "MLflow",
+        "MLOps",
+        "Docker",
+        "Git",
+        "GitHub Actions",
+        "GitLab",
+        "AWS CodePipeline"
+      ]
+    },
+    {
+      "name": "Databases & BI",
+      "items": [
+        "PostgreSQL",
+        "MongoDB",
+        "Microsoft SQL Server",
+        "Power BI",
+        "Tableau",
+        "Looker",
+        "Streamlit",
+        "Matplotlib"
+      ]
+    },
+    {
+      "name": "Process & Governance",
+      "items": [
+        "Agentic SDLC",
+        "Agile Development",
+        "Model Monitoring",
+        "Regulatory Compliance",
+        "Audit Documentation",
+        "User Acceptance Testing"
+      ]
+    }
+  ]
+}

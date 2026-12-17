@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-09 prior-shift-monitor schematic</title>
+<desc>Labelled source and unlabelled target feed CC, BBSE and EM prior estimators, a label-shift check gates posterior reweighting or refusal, and a weekly monitor raises alerts.</desc>
+<style>
+.t{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";font-size:9px;letter-spacing:0.06em;fill:#EAF3FB;text-transform:uppercase}
+.h{font-size:10px}
+.s{opacity:0.7}
+.v{font-size:14px;fill:#9FDBFF}
+.k{stroke:#9FDBFF}
+</style>
+<defs>
+<pattern id="g16" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0 L0 0 0 16" fill="none" stroke="#EAF3FB" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="g80" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0 L0 0 0 80" fill="none" stroke="#EAF3FB" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#EAF3FB" fill-opacity="0.8"/>
+</marker>
+<marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#9FDBFF"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#0D3B66"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g16)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g80)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#EAF3FB" stroke-opacity="0.6"/>
+<text x="28" y="32" class="t h">PN-09 · PRIOR-SHIFT-MONITOR · LABEL-SHIFT SCHEMATIC</text>
+
+<g stroke="#EAF3FB" stroke-opacity="0.6" stroke-width="1" fill="#0D3B66">
+<rect x="16" y="64" width="128" height="40"/>
+<rect x="200" y="64" width="128" height="40"/>
+<rect x="200" y="150" width="128" height="44"/>
+<rect x="16" y="176" width="128" height="40"/>
+<rect x="376" y="96" width="120" height="30"/>
+<rect x="376" y="136" width="120" height="30"/>
+<rect x="376" y="176" width="120" height="30"/>
+<rect x="520" y="136" width="104" height="60"/>
+<rect x="16" y="236" width="128" height="44"/>
+<rect x="200" y="236" width="128" height="44"/>
+</g>
+<rect x="376" y="236" width="120" height="44" fill="#0D3B66" stroke="#9FDBFF" stroke-width="1"/>
+<rect x="512" y="236" width="112" height="44" fill="#0D3B66" stroke="#EAF3FB" stroke-opacity="0.6" stroke-width="1"/>
+
+<text x="24" y="80" class="t">LABELLED SOURCE</text>
+<text x="24" y="94" class="t s">central site</text>
+<text x="208" y="80" class="t">TRAIN MODEL</text>
+<text x="208" y="94" class="t s">std. multinomial LR</text>
+<text x="208" y="166" class="t">CALIBRATED P(Y|X)</text>
+<text x="208" y="181" class="t s">temp + bias</text>
+<text x="24" y="192" class="t">UNLABELLED TARGET</text>
+<text x="24" y="206" class="t s">clinic_a</text>
+<text x="384" y="115" class="t">CC  COUNT</text>
+<text x="384" y="155" class="t">BBSE  INVERT</text>
+<text x="384" y="195" class="t">EM  CALIBRATED</text>
+<text x="528" y="152" class="t">LABEL SHIFT</text>
+<text x="528" y="164" class="t">CHECK</text>
+<text x="528" y="182" class="t s">energy distance</text>
+<text x="452" y="209" class="t s">consistent</text>
+<text x="384" y="254" class="t k" style="fill:#9FDBFF">REWEIGHT</text>
+<text x="384" y="268" class="t s">PPV · workload</text>
+<text x="520" y="254" class="t">REFUSE</text>
+<text x="520" y="268" class="t s">not_label_shift</text>
+<text x="24" y="256" class="t">WEEKLY MONITOR</text>
+<text x="24" y="270" class="t s">99% bootstrap CI</text>
+<text x="208" y="256" class="t">ALERT</text>
+<text x="208" y="270" class="t s">2 weeks outside</text>
+
+<g stroke="#EAF3FB" stroke-opacity="0.7" stroke-width="1" fill="none">
+<line x1="144" y1="84" x2="200" y2="84" marker-end="url(#ar)"/>
+<line x1="264" y1="104" x2="264" y2="150" marker-end="url(#ar)"/>
+<line x1="144" y1="196" x2="200" y2="196" marker-end="url(#ar)"/>
+<line x1="328" y1="172" x2="352" y2="172"/>
+<line x1="352" y1="111" x2="352" y2="191"/>
+<line x1="352" y1="111" x2="376" y2="111" marker-end="url(#ar)"/>
+<line x1="352" y1="151" x2="376" y2="151" marker-end="url(#ar)"/>
+<line x1="352" y1="191" x2="376" y2="191" marker-end="url(#ar)"/>
+<line x1="496" y1="111" x2="504" y2="111"/>
+<line x1="496" y1="151" x2="504" y2="151"/>
+<line x1="496" y1="191" x2="504" y2="191"/>
+<line x1="504" y1="111" x2="504" y2="191"/>
+<line x1="504" y1="166" x2="520" y2="166" marker-end="url(#ar)"/>
+<line x1="80" y1="216" x2="80" y2="236" marker-end="url(#ar)"/>
+<line x1="144" y1="258" x2="200" y2="258" marker-end="url(#ar)"/>
+</g>
+
+<polyline points="548,196 548,216 436,216 436,236" fill="none" stroke="#9FDBFF" stroke-width="1" marker-end="url(#arA)"/>
+<line x1="580" y1="196" x2="580" y2="236" stroke="#EAF3FB" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ar)"/>
+
+<text x="16" y="294" class="t s">clinic_a no-growth prior</text>
+<g stroke="#EAF3FB" stroke-opacity="0.6" stroke-width="1" fill="#0D3B66">
+<rect x="16" y="300" width="192" height="40"/>
+<rect x="224" y="300" width="192" height="40"/>
+<rect x="432" y="300" width="192" height="40"/>
+</g>
+<text x="26" y="314" class="t s">truth</text>
+<text x="26" y="332" class="t v">0.850</text>
+<text x="234" y="314" class="t s">EM estimate</text>
+<text x="234" y="332" class="t v">0.848</text>
+<text x="442" y="314" class="t s">BBSE estimate</text>
+<text x="442" y="332" class="t v">0.854</text>
+</svg>
